@@ -5,10 +5,71 @@ body{position:relative;background-image:radial-gradient(circle at 14% 12%,rgba(2
 body:before{content:"";position:fixed;inset:0;z-index:9997;pointer-events:none;opacity:.55;background-image:radial-gradient(circle,white 0 2px,transparent 2.5px),radial-gradient(circle,white 0 1px,transparent 1.5px),radial-gradient(circle,rgba(255,255,255,.9) 0 1.5px,transparent 2px);background-size:88px 88px,54px 54px,126px 126px;background-position:0 -90px,24px -60px,60px -120px;animation:pokedaeSnow 18s linear infinite}
 @keyframes pokedaeSnow{to{background-position:44px 700px,-20px 560px,120px 820px}}
 @media(prefers-reduced-motion:reduce){body:before{animation:none;opacity:.25}}
-.novBanner{min-height:52px!important;background:linear-gradient(90deg,var(--xmas-pine),#075f39 33%,var(--xmas-red) 67%,var(--xmas-deep))!important;border-bottom:4px solid transparent!important;border-image:repeating-linear-gradient(90deg,#fff 0 18px,var(--xmas-red) 18px 36px) 1!important;color:#fff!important;box-shadow:0 8px 24px rgba(4,30,22,.28)!important}
-.novBanner b{color:var(--xmas-gold)!important;text-shadow:0 2px 10px rgba(0,0,0,.35)}
-.novBanner a{background:#fff!important;color:var(--xmas-deep)!important;border-color:#fff!important;border-radius:999px!important;font-weight:900!important}
-.novBanner a:hover{background:var(--xmas-gold)!important;color:var(--xmas-pine)!important}
+.novBanner{
+  position:relative!important;
+  min-height:54px!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:18px!important;
+  padding:9px 24px!important;
+  background:#101113!important;
+  color:#f5f0e7!important;
+  border:0!important;
+  border-top:3px solid var(--xmas-red)!important;
+  border-bottom:1px solid #2b3038!important;
+  box-shadow:0 6px 20px rgba(0,0,0,.2)!important;
+  font-size:.78rem!important;
+  letter-spacing:.01em!important;
+}
+.novBanner:before{
+  content:""!important;
+  position:absolute!important;
+  left:0!important;
+  top:-3px!important;
+  width:34%!important;
+  height:3px!important;
+  background:#f5f0e7!important;
+  box-shadow:34vw 0 0 var(--xmas-green)!important;
+  pointer-events:none!important;
+}
+.novBanner b{
+  display:inline-flex!important;
+  align-items:center!important;
+  gap:8px!important;
+  color:#fff!important;
+  font-size:.76rem!important;
+  font-weight:950!important;
+  letter-spacing:.13em!important;
+  text-shadow:none!important;
+  white-space:nowrap!important;
+}
+.novBanner span{
+  color:#aaaeb6!important;
+  font-size:.74rem!important;
+  font-weight:700!important;
+  padding-right:5px!important;
+}
+.novBanner a{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  min-height:30px!important;
+  padding:7px 12px!important;
+  background:transparent!important;
+  color:#fff!important;
+  border:1px solid #3b414c!important;
+  border-radius:4px!important;
+  font-size:.66rem!important;
+  font-weight:950!important;
+  letter-spacing:.09em!important;
+  text-transform:uppercase!important;
+  white-space:nowrap!important;
+  transition:background .18s ease,border-color .18s ease,color .18s ease!important;
+}
+.novBanner a:first-of-type{border-color:#5d6470!important}
+.novBanner a:last-of-type{background:var(--red)!important;border-color:var(--red)!important}
+.novBanner a:hover{background:#fff!important;border-color:#fff!important;color:#101113!important}
 .nav,.newsNav{position:relative}
 .nav:before,.newsNav:before{content:"";position:absolute;left:0;right:0;top:-5px;height:5px;background:radial-gradient(circle at 8px 3px,#ff3b3b 0 3px,transparent 4px) 0 0/32px 6px,radial-gradient(circle at 24px 3px,#33d17a 0 3px,transparent 4px) 0 0/32px 6px;filter:drop-shadow(0 0 5px rgba(255,212,90,.75))}
 .novSpotlight{position:relative;overflow:hidden;background:linear-gradient(135deg,#052d22 0%,#075f39 42%,#a30e18 100%)!important;color:#fff!important;border-color:rgba(255,255,255,.22)!important;box-shadow:0 18px 50px rgba(6,55,39,.22)!important}
@@ -24,5 +85,5 @@ body:before{content:"";position:fixed;inset:0;z-index:9997;pointer-events:none;o
 .novEvent{border-left-color:var(--xmas-green)!important}
 footer{position:relative}
 footer:before{content:"HAPPY HOLIDAYS, TRAINERS ✦ COMMUNITY OVER CARDBOARD";display:block;margin:0 0 18px;padding:10px 14px;text-align:center;font-size:.72rem;font-weight:900;letter-spacing:.12em;color:#fff;background:linear-gradient(90deg,var(--xmas-green),var(--xmas-red));border-radius:999px}
-@media(max-width:760px){.novBanner{padding:10px 12px!important;gap:8px!important;flex-wrap:wrap!important}.novBanner span{display:none!important}.novBanner a{font-size:11px!important}.decGiftStrip{grid-template-columns:1fr 1fr}.nav:before,.newsNav:before{display:none}}
+@media(max-width:760px){.novBanner{min-height:48px!important;padding:7px 10px!important;gap:7px!important;justify-content:stretch!important}.novBanner span{display:none!important}.novBanner b{margin-right:auto!important;font-size:.65rem!important;letter-spacing:.08em!important}.novBanner a{min-height:28px!important;padding:6px 8px!important;font-size:.57rem!important;letter-spacing:.05em!important}.decGiftStrip{grid-template-columns:1fr 1fr}.nav:before,.newsNav:before{display:none}}
 @media(max-width:480px){.decGiftStrip{grid-template-columns:1fr}.novSpotlight:after{font-size:80px}}
