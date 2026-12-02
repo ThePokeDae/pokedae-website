@@ -1,0 +1,28 @@
+/* PokéDaé December 2026 holiday layer */
+:root{--xmas-red:#d71920;--xmas-deep:#8f0710;--xmas-green:#08783f;--xmas-pine:#043d2a;--xmas-gold:#ffd45a;--xmas-snow:#f7fbff;--xmas-night:#071a2d}
+html{scroll-behavior:smooth}
+body{position:relative;background-image:radial-gradient(circle at 14% 12%,rgba(255,255,255,.13) 0 1px,transparent 2px),radial-gradient(circle at 78% 8%,rgba(255,255,255,.1) 0 1px,transparent 2px);background-size:46px 46px,72px 72px}
+body:before{content:"";position:fixed;inset:0;z-index:9997;pointer-events:none;opacity:.55;background-image:radial-gradient(circle,white 0 2px,transparent 2.5px),radial-gradient(circle,white 0 1px,transparent 1.5px),radial-gradient(circle,rgba(255,255,255,.9) 0 1.5px,transparent 2px);background-size:88px 88px,54px 54px,126px 126px;background-position:0 -90px,24px -60px,60px -120px;animation:pokedaeSnow 18s linear infinite}
+@keyframes pokedaeSnow{to{background-position:44px 700px,-20px 560px,120px 820px}}
+@media(prefers-reduced-motion:reduce){body:before{animation:none;opacity:.25}}
+.novBanner{min-height:52px!important;background:linear-gradient(90deg,var(--xmas-pine),#075f39 33%,var(--xmas-red) 67%,var(--xmas-deep))!important;border-bottom:4px solid transparent!important;border-image:repeating-linear-gradient(90deg,#fff 0 18px,var(--xmas-red) 18px 36px) 1!important;color:#fff!important;box-shadow:0 8px 24px rgba(4,30,22,.28)!important}
+.novBanner b{color:var(--xmas-gold)!important;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+.novBanner a{background:#fff!important;color:var(--xmas-deep)!important;border-color:#fff!important;border-radius:999px!important;font-weight:900!important}
+.novBanner a:hover{background:var(--xmas-gold)!important;color:var(--xmas-pine)!important}
+.nav,.newsNav{position:relative}
+.nav:before,.newsNav:before{content:"";position:absolute;left:0;right:0;top:-5px;height:5px;background:radial-gradient(circle at 8px 3px,#ff3b3b 0 3px,transparent 4px) 0 0/32px 6px,radial-gradient(circle at 24px 3px,#33d17a 0 3px,transparent 4px) 0 0/32px 6px;filter:drop-shadow(0 0 5px rgba(255,212,90,.75))}
+.novSpotlight{position:relative;overflow:hidden;background:linear-gradient(135deg,#052d22 0%,#075f39 42%,#a30e18 100%)!important;color:#fff!important;border-color:rgba(255,255,255,.22)!important;box-shadow:0 18px 50px rgba(6,55,39,.22)!important}
+.novSpotlight:after{content:"❄";position:absolute;right:22px;top:-18px;font-size:120px;line-height:1;color:rgba(255,255,255,.08);transform:rotate(12deg)}
+.novSpotlight .eyebrow,.novSpotlight .novPill{color:var(--xmas-gold)!important}
+.novSpotlight a{color:var(--xmas-gold)!important}
+.novTile{background:rgba(255,255,255,.1)!important;border-color:rgba(255,255,255,.24)!important;backdrop-filter:blur(6px)}
+.novTile strong{color:var(--xmas-gold)!important}
+.decGiftStrip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}
+.decGiftStrip span{padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);font-weight:850;font-size:.82rem;text-align:center}
+.novCalendar .novDay.active{border-color:var(--xmas-red)!important;box-shadow:inset 0 0 0 1px rgba(215,25,32,.15)}
+.novCalendar .novDay.active .dayNum,.novPill{background:var(--xmas-red)!important;color:#fff!important}
+.novEvent{border-left-color:var(--xmas-green)!important}
+footer{position:relative}
+footer:before{content:"HAPPY HOLIDAYS, TRAINERS ✦ COMMUNITY OVER CARDBOARD";display:block;margin:0 0 18px;padding:10px 14px;text-align:center;font-size:.72rem;font-weight:900;letter-spacing:.12em;color:#fff;background:linear-gradient(90deg,var(--xmas-green),var(--xmas-red));border-radius:999px}
+@media(max-width:760px){.novBanner{padding:10px 12px!important;gap:8px!important;flex-wrap:wrap!important}.novBanner span{display:none!important}.novBanner a{font-size:11px!important}.decGiftStrip{grid-template-columns:1fr 1fr}.nav:before,.newsNav:before{display:none}}
+@media(max-width:480px){.decGiftStrip{grid-template-columns:1fr}.novSpotlight:after{font-size:80px}}
